@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://furth.softwareentwickler.app/sitemap.xml
